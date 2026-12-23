@@ -1,7 +1,7 @@
 {
-  "id": "81383b515efe0bd7",
-  "release": 13,
+  "id": "19c650ddabeb7eda",
+  "release": 14,
   "app": "0.1.2",
-  "bank": "0.1.11",
-  "bankSha256": "8a2c073ea141f276680f1a54e40e0abd1fc231e495c74380c02d08aedc161f1d"
+  "bank": "0.1.12",
+  "bankSha256": "a8bc21c27e77852e4cd4b0d2706cc67b43a7202c97808c2841f754a918180b96"
 }
