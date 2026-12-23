@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "bankVersion": "0.1.19",
-  "sha256": "1d8431908d7ff76ff4c242d545118323aaf6b5381811b3bef2d182f59b0c2e42",
-  "url": "bank.1d8431908d7ff76f.json",
-  "bytes": 2308467,
+  "bankVersion": "0.1.20",
+  "sha256": "779f15386af24d6943befd801e258f0029b92fbf9c718f6b8c4da5c8dc2c1ae1",
+  "url": "bank.779f15386af24d69.json",
+  "bytes": 2585005,
   "minAppVersion": "0.1.0",
-  "builtAt": "2026-12-23T11:29:09.370Z",
+  "builtAt": "2026-12-23T12:23:40.794Z",
   "shippable": true,
   "counts": {
-    "primary": 201,
-    "followup": 387,
+    "primary": 235,
+    "followup": 412,
     "byPriority": {
       "P0": 212,
-      "P1": 345,
-      "P2": 31
+      "P1": 398,
+      "P2": 37
     },
     "byRoot": {
-      "agents": 104,
+      "agents": 125,
       "evaluation": 95,
-      "inference-serving": 24,
+      "inference-serving": 40,
       "llm-foundations": 60,
-      "post-training": 70,
+      "post-training": 89,
       "rag-retrieval": 59,
-      "rl-preference": 125,
-      "training-systems": 51
+      "rl-preference": 126,
+      "training-systems": 53
     },
     "byKind": {
-      "fixed": 517,
-      "open": 71
+      "fixed": 564,
+      "open": 83
     }
   }
 }
