@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "bankVersion": "0.1.31",
-  "sha256": "8d4f1abddb1a4d4703fc0df560f64bc8a8f0975ae6c54cd88ccc93cb72491c6f",
-  "url": "bank.8d4f1abddb1a4d47.json",
+  "bankVersion": "0.1.32",
+  "sha256": "6518c768ebf03730bcdb4fc05f620926d66097d5a41acb04c062fcf18377f533",
+  "url": "bank.6518c768ebf03730.json",
   "bytes": 3238195,
   "minAppVersion": "0.1.0",
-  "builtAt": "2026-12-24T19:38:37.257Z",
+  "builtAt": "2026-12-24T22:44:44.936Z",
   "shippable": true,
   "counts": {
     "primary": 305,
